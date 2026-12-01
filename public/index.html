@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9e7ff">
+  <title>PromptAI — Your little AI sidekick</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="PromptAI home">
+      <span class="brand-icon">✦</span><span>prompt<span class="brand-ai">ai</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#home">Home</a><a href="#features">About</a><a href="#how">How it works</a>
+    </nav>
+    <button class="header-cta" id="headerStart">Let's chat <span>↗</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <span class="pill"><i></i> YOUR FRIENDLY AI ASSISTANT</span>
+          <h1>Great for<br><em>learning & creating.</em></h1>
+          <p>Have a question? A big idea? PromptAI is here to help you understand concepts, explore ideas and get things done.</p>
+          <button class="primary-btn" id="heroStart">Start chatting <span>→</span></button>
+          <div class="tiny-proof"><span class="proof-stars">✦ ✦ ✦</span> A little help for curious minds</div>
+        </div>
+        <div class="hero-art" aria-label="Friendly illustrated AI robot">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="float-symbol plus">✚</span><span class="float-symbol sparkle-one">✦</span>
+          <span class="float-symbol bubble">•••</span><span class="float-symbol mini-heart">♥</span>
+          <div class="bot-shadow"></div>
+          <div class="bot">
+            <div class="antenna"></div><div class="bot-ear left"></div><div class="bot-ear right"></div>
+            <div class="bot-head"><div class="bot-eye eye-left"></div><div class="bot-eye eye-right"></div><div class="bot-smile"></div><div class="bot-cheek cheek-left"></div><div class="bot-cheek cheek-right"></div></div>
+            <div class="bot-neck"></div><div class="bot-body"><span>✦</span></div>
+            <div class="bot-arm arm-left"></div><div class="bot-arm arm-right"></div>
+            <div class="bot-leg leg-left"></div><div class="bot-leg leg-right"></div>
+          </div>
+          <div class="chat-float"><span>✦</span> Hi there! What shall we learn?</div>
+          <div class="sparkle-two">✧</div>
+        </div>
+        <div class="hero-bottom"><span>✦</span> Made for questions, ideas and curious minds <span class="bottom-right">SCROLL TO EXPLORE ↓</span></div>
+      </div>
+    </section>
+
+    <section class="feature-section" id="features">
+      <div class="feature-card feature-art-card">
+        <div class="phone-scene">
+          <div class="phone">
+            <div class="phone-speaker"></div><div class="phone-screen">
+              <div class="phone-logo">✦</div><div class="phone-chat">Hi! How can I help you today?</div>
+              <div class="phone-user">Explain photosynthesis 🌱</div>
+              <div class="phone-answer">Plants use sunlight to make their own food. It's nature's little kitchen!</div>
+              <div class="phone-input">Ask anything... <span>↑</span></div>
+            </div>
+          </div>
+          <span class="phone-star star-a">✦</span><span class="phone-star star-b">✧</span>
+        </div>
+        <div class="feature-copy">
+          <span class="section-tag">SIMPLE & FRIENDLY</span>
+          <h2>Ready to use<br><em>AI conversations</em></h2>
+          <p>Ask questions in your own words and get helpful explanations. Continue the conversation whenever you want.</p>
+          <button class="outline-btn" id="featureStart">Try PromptAI <span>→</span></button>
+        </div>
+      </div>
+      <div class="feature-card second-card" id="how">
+        <div class="feature-copy">
+          <span class="section-tag">MADE FOR EVERYDAY LEARNING</span>
+          <h2>One prompt can<br><em>start something great.</em></h2>
+          <p>Understand tough topics, compare ideas, write code snippets and explore new possibilities with your AI study partner.</p>
+          <button class="outline-btn" id="secondStart">Ask your first question <span>→</span></button>
+        </div>
+        <div class="idea-art">
+          <div class="idea-circle"></div><div class="idea-card"><span>✦</span><b>Big ideas, made simple.</b><small>Ask • Learn • Create</small></div>
+          <div class="idea-bubble">?</div><div class="idea-star">✧</div>
+        </div>
+      </div>
+    </section>
+
+    <footer><a class="brand footer-brand" href="#"><span class="brand-icon">✦</span><span>prompt<span class="brand-ai">ai</span></span></a><span>Prompt Engineering Laboratory · Mini Project</span><span>Made with curiosity ♡</span></footer>
+  </main>
+
+  <div class="chat-overlay" id="chatOverlay" aria-hidden="true">
+    <section class="chat-window" role="dialog" aria-modal="true" aria-label="PromptAI chat">
+      <header class="chat-header">
+        <div class="chat-brand"><span class="brand-icon">✦</span><div><b>PromptAI</b><small>Your friendly AI sidekick</small></div></div>
+        <div class="chat-head-actions"><button id="newChat" title="New chat">＋</button><button id="closeChat" title="Close chat">×</button></div>
+      </header>
+      <div class="chat-layout">
+        <aside class="chat-history">
+          <div class="history-label">YOUR CHATS <button id="clearHistory">Clear</button></div>
+          <div id="chatList"></div>
+          <div class="history-foot"><i></i> Ready to help you learn</div>
+        </aside>
+        <div class="chat-main">
+          <div class="chat-messages" id="messages">
+            <div class="chat-welcome" id="chatWelcome">
+              <div class="welcome-bot">✦</div><span class="section-tag">HELLO, CURIOUS MIND!</span>
+              <h2>What can I help<br><em>you discover?</em></h2>
+              <p>Ask me anything. Let's make learning feel a little easier.</p>
+              <div class="quick-prompts">
+                <button data-prompt="Explain object-oriented programming in simple language with an example.">Explain OOP simply <span>↗</span></button>
+                <button data-prompt="Explain photosynthesis step by step.">Learn a science topic <span>↗</span></button>
+                <button data-prompt="Write a Java program to check whether a number is prime and explain it.">Help me with Java <span>↗</span></button>
+              </div>
+            </div>
+          </div>
+          <form class="chat-composer" id="promptForm">
+            <textarea id="promptInput" rows="1" maxlength="8000" placeholder="Type your question here..."></textarea>
+            <div class="composer-foot"><span>✧ PromptAI can make mistakes. Check important answers.</span><button id="sendBtn" type="submit" aria-label="Send">↑</button></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
